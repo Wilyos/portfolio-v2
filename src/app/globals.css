@@ -1,26 +1,45 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --kraft-dark: #0d1a0f;    /* verde muy oscuro, fondo principal */
+  --kraft-card: #122015;    /* verde oscuro, fondo de tarjetas   */
+  --kraft-light: #e8f5e9;   /* verde blanquecino, textos         */
+  --kraft-muted: #7aab82;   /* verde medio, textos secundarios   */
+  --kraft-accent: #4caf73;  /* verde vibrante, acento principal  */
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-kraft-dark: var(--kraft-dark);
+  --color-kraft-card: var(--kraft-card);
+  --color-kraft-light: var(--kraft-light);
+  --color-kraft-muted: var(--kraft-muted);
+  --color-kraft-accent: var(--kraft-accent);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--kraft-dark);
+  color: var(--kraft-light);
+  font-family: system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  color-scheme: dark;
+}
+
+/* Scrollbar personalizado */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--kraft-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--kraft-accent);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--kraft-light);
 }
