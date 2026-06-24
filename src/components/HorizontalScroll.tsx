@@ -90,7 +90,7 @@ export default function HorizontalScroll() {
               </p>
             </div>
             <a
-              href="https://wa.me/573000000000?text=Hola,%20necesito%20un%20empaque%20personalizado"
+              href="https://wa.me/573116111687?text=Hola,%20necesito%20un%20empaque%20personalizado"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-kraft-accent hover:bg-kraft-accent/90 text-kraft-dark font-bold px-6 py-3 rounded-xl transition-all duration-300 hover:scale-105"

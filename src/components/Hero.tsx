@@ -73,7 +73,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-xl text-kraft-muted max-w-2xl mx-auto mb-10 leading-relaxed"
         >
-          Más de 12 referencias en papel kraft, personalizables en 1 color o
+          Más de 12 referencias en papel Premium, personalizables en 1 color o
           multicolor. Diseñados para proteger y enamorar a tus clientes.
         </motion.p>
 
