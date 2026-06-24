@@ -13,7 +13,7 @@ export default function Hero() {
           alt="Fondo de pantalla Hero PC"
           fill
           priority
-          sizes="100vw"
+          sizes="(min-width: 768px) 100vw, 1px"
           className="object-cover"
         />
         {/* Overlay oscuro para legibilidad */}
@@ -27,7 +27,7 @@ export default function Hero() {
           alt="Fondo de pantalla Hero Móvil"
           fill
           priority
-          sizes="100vw"
+          sizes="(max-width: 767px) 100vw, 1px"
           className="object-cover"
         />
         {/* Overlay oscuro para legibilidad */}
