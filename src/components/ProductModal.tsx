@@ -282,7 +282,7 @@ function ProductInfo({
       {/* ¿Qué cabe? */}
       <div>
         <p className="text-kraft-accent text-xs uppercase tracking-widest font-semibold mb-3">
-          ¿Qué cabe dentro?
+          ¿Empaque apto para?
         </p>
         <div className="grid grid-cols-1 gap-2">
           {product.capacity.map((item) => (
