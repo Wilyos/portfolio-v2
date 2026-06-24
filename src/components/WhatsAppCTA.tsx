@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 
 export default function WhatsAppCTA() {
-  const whatsappNumber = "573000000000";
+  const whatsappNumber = "573116111687";
   const defaultMessage = encodeURIComponent(
     "Hola, vi su catálogo de empaques kraft y me gustaría cotizar."
   );

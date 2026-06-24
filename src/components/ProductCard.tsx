@@ -21,6 +21,8 @@ const tagColors: Record<string, string> = {
 };
 
 const colorMap: Record<string, string> = {
+  "1 Color": "bg-green-100 border-green-400 text-green-900",
+  "Full color": "bg-green-600 border-green-500 text-green-50",
   Natural: "bg-green-100 border-green-400 text-green-900",
   Blanco: "bg-white border-gray-300 text-gray-800",
   Negro: "bg-gray-900 border-gray-600 text-gray-100",

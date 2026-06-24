@@ -62,7 +62,7 @@ export default function Hero() {
             Ver Catálogo
           </a>
           <a
-            href="https://wa.me/573000000000?text=Hola,%20quiero%20cotizar%20empaques%20kraft"
+            href="https://wa.me/573116111687?text=Hola,%20quiero%20cotizar%20empaques%20kraft"
             target="_blank"
             rel="noopener noreferrer"
             className="border border-kraft-accent/50 text-kraft-accent hover:bg-kraft-accent/10 font-semibold px-8 py-4 rounded-xl text-lg transition-all duration-300"

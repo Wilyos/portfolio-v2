@@ -8,6 +8,8 @@ import { Product } from "@/data/products";
 
 /* ── helpers ──────────────────────────────────────────── */
 const colorMap: Record<string, string> = {
+  "1 Color": "bg-green-100 border-green-400 text-green-900",
+  "Full color": "bg-green-600 border-green-500 text-green-50",
   Natural: "bg-green-100 border-green-400 text-green-900",
   Blanco: "bg-white border-gray-300 text-gray-800",
   Negro: "bg-gray-900 border-gray-600 text-gray-100",
@@ -140,14 +142,14 @@ function Carousel({ product }: { product: Product }) {
         {/* Flechas */}
         <button
           onClick={prev}
-          className="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/40 backdrop-blur-sm border border-white/10 flex items-center justify-center text-kraft-muted hover:text-kraft-accent hover:border-kraft-accent/40 transition-all z-10"
+          className="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/30 border border-white/10 flex items-center justify-center text-kraft-muted hover:text-kraft-accent hover:border-kraft-accent/40 transition-all z-10"
           aria-label="Anterior imagen"
         >
           ‹
         </button>
         <button
           onClick={next}
-          className="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/40 backdrop-blur-sm border border-white/10 flex items-center justify-center text-kraft-muted hover:text-kraft-accent hover:border-kraft-accent/40 transition-all z-10"
+          className="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/30 border border-white/10 flex items-center justify-center text-kraft-muted hover:text-kraft-accent hover:border-kraft-accent/40 transition-all z-10"
           aria-label="Siguiente imagen"
         >
           ›
@@ -315,7 +317,7 @@ function ProductInfo({
       {/* Acciones */}
       <div className="flex flex-col gap-3 pt-2">
         <a
-          href={`https://wa.me/573000000000?text=${waMessage}`}
+          href={`https://wa.me/573116111687?text=${waMessage}`}
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center justify-center gap-2 bg-green-500 hover:bg-green-400 text-white font-bold py-3 rounded-xl text-base transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_0_24px_rgba(76,175,115,0.45)]"
