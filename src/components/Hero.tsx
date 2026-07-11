@@ -9,7 +9,7 @@ export default function Hero() {
       {/* Imagen de fondo para PC */}
       <div className="absolute inset-0 hidden md:block select-none pointer-events-none">
         <Image
-          src="/HeroH.webp"
+          src="/HeroH.webp" 
           alt="Fondo de pantalla Hero PC"
           fill
           priority
@@ -50,7 +50,7 @@ export default function Hero() {
           transition={{ duration: 0.6 }}
           className="inline-block bg-kraft-accent/20 border border-kraft-accent/40 text-kraft-accent text-sm font-medium px-4 py-1.5 rounded-full mb-6 tracking-widest uppercase"
         >
-          Empaques de Papel Kraft Personalizables
+          Empaques de Papel premium Personalizables
         </motion.span>
 
         {/* Título principal */}
@@ -73,7 +73,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-xl text-kraft-muted max-w-2xl mx-auto mb-10 leading-relaxed"
         >
-          Más de 12 referencias en papel Premium, personalizables en 1 color o
+          Más de 12 referencias en papel premium, personalizables en 1 color o
           multicolor. Diseñados para proteger y enamorar a tus clientes.
         </motion.p>
 
